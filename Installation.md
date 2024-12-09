@@ -1,9 +1,3 @@
-# Web Server Installation Guide
-
-This guide outlines the steps to deploy the Mc simple website application on various web server environments. Follow the instructions carefully to ensure a successful setup.
-
----
-
 ## Web Server Installation (Apache, Nginx, etc.)
 
 1. **Download the Build**:
