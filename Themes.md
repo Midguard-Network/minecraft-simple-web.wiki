@@ -1,4 +1,4 @@
-# How to Add and Configure a Theme in Mc Simple Website
+# How to Add and Configure a Theme
 
 This guide will walk you through the steps to create a new theme for your Mc Simple Website project and integrate it seamlessly into your configuration.
 
